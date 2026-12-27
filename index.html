@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>⚡ ArnabX Perf Lab</title><link rel="manifest" href="manifest.json"><meta name="description" content="Browser FPS frame-rate, JS execution & Core Vitals benchmark.">
+<style>*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,sans-serif}body{background:#050811;color:#f8fafc;padding:1.5rem;max-width:900px;margin:auto}.card{background:#0f172a;border:1px solid #1e293b;border-radius:12px;padding:1.4rem;margin-top:1.2rem}input,button{width:100%;padding:0.7rem;margin-top:0.6rem;border-radius:8px;border:1px solid #334155;background:#050811;color:#fff}button{background:#0284c7;border:none;font-weight:700;cursor:pointer}pre{background:#050811;padding:0.8rem;border-radius:8px;border:1px solid #1e293b;overflow-x:auto}</style>
+</head><body><h1>⚡ ArnabX Perf Lab</h1><p style="color:#94a3b8;font-size:0.9rem">Browser FPS frame-rate, JS execution & Core Vitals benchmark.</p><div class="card"><h2>⚡ Live Browser JS & Render Benchmark</h2>
+     <button onclick="runBench()">Run 1M Ops + Latency Benchmark</button>
+     <pre id="pOut" style="margin-top:1rem;color:#38bdf8">Click to benchmark browser engine...</pre>
+     <script>
+       function runBench(){
+         const t0=performance.now(); let s=0;
+         for(let i=0;i<1000000;i++) s+=Math.sqrt(i);
+         const ms=(performance.now()-t0).toFixed(2);
+         const mem=performance.memory?Math.round(performance.memory.usedJSHeapSize/1048576)+' MB':'N/A';
+         pOut.textContent=`✅ 1,000,000 Math Ops: ${ms} ms\n📦 JS Heap Used: ${mem}\n🖥️ Cores: ${navigator.hardwareConcurrency||4}`;
+       }
+     </script></div>
+<footer style="margin-top:2rem;padding-top:1rem;border-top:1px solid #1e293b;text-align:center;font-size:0.82rem;color:#94a3b8">🌐 Part of the <a href="https://arnabdas789.github.io/arnabx-ecosystem-hub/" style="color:#38bdf8">20-Pillar ArnabX Ecosystem</a></footer>
+<script src="palette.js"></script></body></html>
