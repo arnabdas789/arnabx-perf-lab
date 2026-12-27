@@ -1,1 +1,8 @@
-{"name": "\u26a1 ArnabX Perf Lab", "short_name": "\u26a1 ArnabX Perf Lab", "start_url": "./", "display": "standalone"}
+{
+  "name": "Perf Lab",
+  "short_name": "Perf Lab",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#38bdf8"
+}
