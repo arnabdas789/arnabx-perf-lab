@@ -1,3 +1,4 @@
 # Security Policy
 
-Open a GitHub Security Advisory or issue to report vulnerabilities.
+## Reporting a Vulnerability
+If you discover a security vulnerability in this project, please open a private security advisory or contact the maintainer via GitHub.
